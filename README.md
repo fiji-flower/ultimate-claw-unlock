@@ -1,5 +1,15 @@
 # Ultimate Claw Unlock
 
+## ⟡ Final version here
+
+The little lab grew up and got a bigger room. The final build of this specimen lives here:
+
+- **Secret Plushie Lab:** https://fiji-flower.github.io/secret-plushie-lab/
+
+Same plushie, final stitches. This page is still the first unlock.
+
+---
+
 omgggg the plushie customization is live and this is how it turned out.
 
 The special unlock for collecting every plushie from the claw machine.
